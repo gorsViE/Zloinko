@@ -1,0 +1,88 @@
+{
+  "Jozie71": {
+    "password": "$2b$10$QCs7YEKzEB80beo656WOn.GrLxEkkArgyu6Kf9wXTM3Zb.iYwg68y",
+    "followers": [
+      "pepperalongcheese",
+      "gors_vie",
+      "pepperalongcheesee",
+      "Jozie73"
+    ],
+    "following": [
+      "pepperalongcheese",
+      "gors_vie"
+    ],
+    "profilePic": "Jozie71.PNG"
+  },
+  "Number": {
+    "password": "$2b$10$B/BcpzAwrKBTcCU/pecMv.bhzBrgD9ZzpVk8kcxz7yv5C0Ivm5UGq"
+  },
+  "gorsViE": {
+    "password": "$2b$10$VAV7SElItaZ5F/DEgBTzbegZJPxWsXvi01A59HwKfcZiEsxk9dsqa"
+  },
+  "gors_vie": {
+    "password": "$2b$10$sgqppLBum82ssNfZ47ZlVuHb3Bbd2fGOXV2rf73QJ6u65c1xUdsEi",
+    "followers": [
+      "Jozie73",
+      "Jozie71",
+      "PIkolover",
+      "pepperalongcheesee"
+    ],
+    "following": [
+      "Jozie71",
+      "pepperalongcheese",
+      "PLEAZDOMAN1964"
+    ]
+  },
+  "Jozie73": {
+    "password": "$2b$10$ttc2bAaMHMgSR3TBiWtqfeXys4P5e9kjUVIadzxxevulipY6QI0d.",
+    "following": [
+      "gors_vie",
+      "Jozie71"
+    ],
+    "followers": [
+      "pepperalongcheese"
+    ]
+  },
+  "pepperalongcheese": {
+    "password": "$2b$10$WlSME.tgyRD33dHwF2tDrOGKinGwpiozoF7qU9JwyrtqtDomdRL7C",
+    "following": [
+      "Jozie73",
+      "Jozie71"
+    ],
+    "profilePic": "pepperalongcheese.png",
+    "followers": [
+      "Jozie71",
+      "gors_vie"
+    ]
+  },
+  "pepperalongcheesee": {
+    "password": "$2b$10$7GrU8m4rV4tUe24MXSOiLul8Ao6h/gFNGrEKwJz1yYDJG8JQUu1Uy",
+    "profilePic": null,
+    "followers": [],
+    "following": [
+      "PLEAZDOMAN1964",
+      "Jozie71",
+      "gors_vie"
+    ],
+    "history": [
+      "f05d3307-3dda-4a76-99e3-6b5792f512ac"
+    ]
+  },
+  "PIkolover": {
+    "password": "$2b$10$TllcDtjlQN9YrAZF/zL8t.cykanW/kKlNMWPhMIgntHhq44JT3yJW",
+    "profilePic": null,
+    "followers": [],
+    "following": [
+      "gors_vie"
+    ]
+  },
+  "PLEAZDOMAN1964": {
+    "password": "$2b$10$VuVGMd04zPdcz/636Vr0nuCHrfg0K9jylPpUCdaLx.Wvsz8P1puz2",
+    "profilePic": null,
+    "followers": [
+      "pepperalongcheesee",
+      "gors_vie"
+    ],
+    "following": []
+  }
+}
